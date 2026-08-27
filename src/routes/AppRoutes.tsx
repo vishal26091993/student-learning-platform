@@ -19,6 +19,8 @@ import CertificateDetailsPage from "@/pages/student/CertificateDetailsPage"
 import ExamResultPage from "@/pages/student/ExamResultPage"
 import ExamsPage from "@/pages/student/ExamsPage"
 import ProfilePage from "@/pages/student/ProfilePage"
+import SettingsPage from "@/pages/student/SettingsPage"
+import ChangePasswordPage from "@/pages/student/ChangePasswordPage"
 
 function AppRoutes() {
   return (
@@ -102,6 +104,14 @@ function AppRoutes() {
           path="/dashboard/profile"
           element={<ProfilePage />}
         />
+        <Route
+          path="/dashboard/settings"
+          element={<SettingsPage />}
+        />
+       <Route
+        path="/dashboard/settings/security"
+        element={<ChangePasswordPage />}
+      />
       </Routes>
     </BrowserRouter>
   )
