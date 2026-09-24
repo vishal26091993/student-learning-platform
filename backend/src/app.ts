@@ -3,6 +3,7 @@ import cors from "cors"
 import courseRoutes from "./routes/courseRoutes.js"
 import authRoutes from "./routes/authRoutes.js"
 import studentRoutes from "./routes/studentRoutes.js"
+import examRoutes from "./routes/examRoutes.js"
 
 const app = express()
 
@@ -36,5 +37,6 @@ app.get(
 app.use("/api/courses", courseRoutes)
 app.use("/api/auth",authRoutes)
 app.use("/api/student",studentRoutes)
+app.use("/api/exams", examRoutes)
 
 export default app
